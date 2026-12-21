@@ -78,27 +78,27 @@ footer{padding:40px 0;color:var(--mute);border-top:4px solid var(--red)}
 <p><b>Goal:</b> reconstruct an intrusion cold, using only logs.</p>
 <p><b>Work:</b> traced SQL injection, command injection, a reverse shell and sudo escalation across 3 log sources.</p>
 <p><b>Result:</b> 3 ATT&CK techniques mapped and Sigma detections written.</p>
-<a href="https://github.com/radheya-jpg/dvwa-attack-chain-home-lab">View documentation</a><a href="https://medium.com/@shahaneradheya/a-dvwa-attack-chain-reconstructed-cold-from-splunk-logs-3c98f9cee04d">Read the write-up</a></div></details>
+<a href="https://github.com/radheya-jpg/dvwa-attack-chain-home-lab">View code</a><a href="https://medium.com/@shahaneradheya/a-dvwa-attack-chain-reconstructed-cold-from-splunk-logs-3c98f9cee04d">Read the write-up</a></div></details>
 <details><summary><h3>AI agent prompt injection lab</h3><small>Python, Ollama, ChromaDB, Splunk, MITRE ATLAS. September 2026</small></summary><div class="doc">
 <p><b>Goal:</b> show how a poisoned knowledge base can turn a RAG agent against its owner.</p>
 <p><b>Work:</b> triggered file exfiltration and traced the 7-stage chain in Splunk.</p>
 <p><b>Result:</b> a Sigma rule that classified all 4 trials correctly.</p>
-<a href="https://github.com/radheya-jpg/ai-prompt-injection-Splunk-lab">View documentation</a></div></details>
+<a href="https://github.com/radheya-jpg/ai-prompt-injection-Splunk-lab">View code</a></div></details>
 <details><summary><h3>AWS cloud attack chain</h3><small>S3, IAM, STS, CloudTrail, Elasticsearch, Kibana. September 2026</small></summary><div class="doc">
 <p><b>Goal:</b> follow an S3 misconfiguration through to privilege escalation in a simulated lab.</p>
 <p><b>Work:</b> public bucket, exposed credentials, then sts:AssumeRole to admin in a 5-step chain.</p>
 <p><b>Result:</b> timeline rebuilt from CloudTrail events in Kibana and mapped to ATT&CK.</p>
-<a href="https://github.com/radheya-jpg/aws-cloud-attack-chain">View documentation</a></div></details>
+<a href="https://github.com/radheya-jpg/aws-cloud-attack-chain">View code</a></div></details>
 <details><summary><h3>ISO 27001 internal audit simulation</h3><small>ISO/IEC 27001:2022, NIST CSF 2.0. October 2026</small></summary><div class="doc">
 <p><b>Goal:</b> audit a simulated cloud SaaS company.</p>
 <p><b>Work:</b> reviewed 30 Annex A controls.</p>
 <p><b>Result:</b> 6 findings (3 High), cross-referenced to NIST CSF 2.0.</p>
-<a href="https://github.com/radheya-jpg/iso-27001-internal-audit-simulation">View documentation</a></div></details>
+<a href="https://github.com/radheya-jpg/iso-27001-internal-audit-simulation">View documents</a></div></details>
 <details><summary><h3>IOC Enricher</h3><small>Python, Splunk, VirusTotal, Shodan, OTX. Team of 2. October 2026</small></summary><div class="doc">
 <p><b>Goal:</b> turn several threat intelligence lookups into one answer.</p>
 <p><b>Work:</b> a CLI that scores IPs, domains and hashes using YAML-configurable weights, plus a custom <code>| iocenrich</code> Splunk command.</p>
 <p><b>Result:</b> evaluated on a small labelled set of 6 IOCs.</p>
-<a href="https://github.com/radheya-jpg/ioc-enricher">View documentation</a></div></details>
+<a href="https://github.com/radheya-jpg/ioc-enricher">View code</a></div></details>
 <details><summary><h3>Earlier work</h3><small>IDS/IPS, password manager, production website</small></summary><div class="doc">
 <p><b>IDS/IPS system (2025):</b> Suricata and Zeek feeding Splunk dashboards.</p>
 <p><b>Zero-knowledge password manager (2026):</b> client-side encryption and secure key derivation.</p>
